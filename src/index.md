@@ -34,6 +34,17 @@ I am also curently working with [Son Ho](https://www.sonho.fr/) on Aeneas, a too
 # Publications
 
 ``` yaml {.paper}
+title: "Formal Verification of Concurrent Union-Find using Osiris"
+authors: Remy Seassau
+venue: "JFLA 2027: Journées Francophones des Langages Applicatifs "
+year: 2027
+files:
+  - text: Paper
+    type: pdf
+    src: papers/concurrrent-union-find.pdf
+```
+
+``` yaml {.paper}
 title: Formal semantics and Program Logics for a Fragment of OCaml
 authors: Remy Seassau, Irene Yoon, Jean-Marie Madiot, François Pottier
 venue: "ICFP 2025: International Conference on Functional Programming"
