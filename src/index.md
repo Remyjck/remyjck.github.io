@@ -41,7 +41,7 @@ year: 2027
 files:
   - text: Paper
     type: pdf
-    src: papers/concurrrent-union-find.pdf
+    src: papers/concurrent-union-find.pdf
 ```
 
 ``` yaml {.paper}
